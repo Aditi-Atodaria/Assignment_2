@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;0,900&family=Barlow:wght@400;500&display=swap');
+
+@font-face{
+    font-family:'Manrope';
+    src:url('./fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style:normal;
+    font-display:swap;
+}
+
+@font-face{
+    font-family:'Barlow';
+    src:url('./fonts/BarlowCondensed-Light.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style:normal;
+    font-display:swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Barlow', sans-serif;
+    background-color:#ffffff
+}
+
+.page {
+   width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  flex-shrink: 0;
+ 
+}
+
+
+.logo {
+    position: absolute;
+    top: 30px;
+    left: 44px;
+    z-index: 10;
+}
+
+.logo svg {
+    width: 42px;
+    height: 42px;
+}
+
+
+.side {
+    position: absolute;
+    top: 30px;
+    right: 44px;
+    text-align: right;
+    z-index: 10;
+}
+
+.side h6 {
+    font-family: 'Barlow', sans-serif;
+    font-size: 8.5px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: #555;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+}
+
+
+.title {
+    position: relative;
+    text-align: left;
+    width: 100%;
+    left:375px;
+    padding: 0 30px;
+}
+
+.title img{
+    width:45px;
+    height:45px;
+}
+
+.title h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(30px, 3vw, 70px);
+    font-weight: 100;
+    line-height: 1.0;
+    letter-spacing: -0.08em;
+    color: #770417;
+    text-transform: uppercase;
+}
+
+.sub span {
+    color: #a89898;
+}
+
+.sub{
+    left:200px;
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(30px, 3vw, 70px);
+    font-weight: 100;
+    line-height: 1.0;
+    letter-spacing: -0.08em;
+    color: #770417;
+    text-transform: uppercase;
+}
+
+
+
+.description {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    margin-top: 20px;
+    padding: 0 40px;
+    left:320px;
+}
+
+.description p {
+    font-size: 10px;
+    font-weight: 400;
+    color: #BC0002;
+    line-height: 1;
+    max-width: 260px;
+    margin-left: 14%;
+}
+
+
+.images-wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: right;
+    margin-top: 28px;
+    padding: 0 40px;
+    justify-content: right;
+    right:208px
+}
+
+
+.projects-label {
+    position: absolute;
+    left: 250px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.projects-label p {
+    font-family: 'Barlow', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: #4a0a0e;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    letter-spacing: 0.05em;
+    line-height: 1.7;
+}
+
+
+.images {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+}
+
+.images img {
+    width: 230px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+
+.footer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 56px;
+    padding-bottom: 60px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.footer-title {
+    text-align: center;
+}
+
+.footer-title h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(30px, 3vw, 70px);
+    font-weight: 100;
+    line-height: 1.0;
+    letter-spacing: -0.07em;
+    color: #770417;
+    text-transform: uppercase;
+}
+
+.footer-title h1 span {
+    color: #a89898;
+}
+
+.footer-description {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.footer-description p {
+    font-size: 12px;
+    color: #BC0002;
+    line-height: 1;
+    max-width: 480px;
+}
